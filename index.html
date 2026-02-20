@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plaimanas Test</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="site-header-inner">
+            <div class="site-header-left">
+                <div class="currency" id="currency">
+                    <button class="currency-btn" id="currencyBtn" type="button" aria-haspopup="true"
+                        aria-expanded="false">
+                        TH - THB <span class="currency-chev">▾</span>
+                    </button>
+                    <div class="currency-menu" id="currencyMenu" role="menu" aria-label="Currency menu">
+                        <button class="currency-item" type="button" role="menuitem">US - USD</button>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="site-nav" aria-label="Primary">
+                <a class="nav-link" href="#">WOMEN</a>
+                <a class="nav-link" href="#">COLLECTIONS</a>
+                <a class="nav-link nav-link--editorial" href="#" aria-haspopup="true"
+                    aria-expanded="false">EDITORIAL</a>
+                <a class="nav-link" href="#">NEWS</a>
+                <a class="nav-link" href="#">STORIES</a>
+            </nav>
+
+            <div class="site-header-right">
+                <a class="header-link" href="#">SIGN IN</a>
+                <span class="nav-bag" aria-label="Bag">
+                    <img class="nav-bag-icon" src="/assets/vector.png" alt="bag" />
+                </span>
+
+                <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+                    <span class="burger-lines" aria-hidden="true">
+                        <span></span><span></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+        <div class="mega" id="editorialMenu" aria-label="Editorial submenu">
+            <div class="mega-inner" id="editorialInner">
+                <a class="mega-item" href="#">A.S.C</a>
+                <a class="mega-item" href="#">BAZAAR</a>
+                <a class="mega-item" href="#">ELLE</a>
+                <a class="mega-item" href="#">GQ</a>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+            <div class="mobile-menu-top">
+                <button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="Close menu">×</button>
+            </div>
+
+            <nav class="mobile-menu-nav" aria-label="Mobile menu">
+                <a class="mobile-menu-link" href="#">WOMEN</a>
+                <a class="mobile-menu-link" href="#">COLLECTIONS</a>
+
+                <button class="mobile-menu-link mobile-menu-link-btn" id="mobileEditorialBtn" type="button"
+                    aria-expanded="false">
+                    <span>EDITORIAL</span><span class="mobile-menu-chev">▾</span>
+                </button>
+
+                <div class="mobile-submenu" id="mobileEditorialSub" aria-hidden="true">
+                    <a class="mobile-submenu-link" href="#">A.S.C</a>
+                    <a class="mobile-submenu-link" href="#">BAZAAR</a>
+                    <a class="mobile-submenu-link" href="#">ELLE</a>
+                    <a class="mobile-submenu-link" href="#">GQ</a>
+                </div>
+
+                <a class="mobile-menu-link" href="#">NEWS</a>
+                <a class="mobile-menu-link" href="#">STORIES</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-media">
+                <video class="hero-media-el" autoplay muted loop playsinline>
+                    <source src="assets/mockup_video576.mp4" type="video/mp4" />
+                </video>
+            </div>
+            <h1 class="hero-title" aria-label="PLAIMANAS">PLAIMANAS</h1>
+        </section>
+
+        <section class="campaign" aria-label="Campaign blocks">
+            <div class="campaign-wrap">
+                <article class="c-card c-card--square-sm is-sticky-title">
+                    <div class="c-card-media-wrap">
+                        <img class="c-card-img" src="/assets/product-new.jpg" alt="NEW product" />
+                    </div>
+                    <div class="c-card-center">
+                        <div class="c-card-title">NEW</div>
+                    </div>
+                </article>
+                <div class="c-card-caption">
+                    <div class="c-card-cap-title">Sed egestas, nibh a condimentum imperdiet</div>
+                    <div class="c-card-cap-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </div>
+                </div>
+
+                <article class="c-card c-card--wide is-sticky-title">
+                    <div class="c-card-media-wrap">
+                        <video class="c-card-video" autoplay muted loop playsinline>
+                            <source src="/assets/product-bestseller.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div class="c-card-center">
+                        <div class="c-card-title">BESTSELLER</div>
+                    </div>
+                </article>
+                <div class="c-card-caption">
+                    <div class="c-card-cap-title">Sed egestas, nibh a condimentum imperdiet</div>
+                    <div class="c-card-cap-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </div>
+                </div>
+
+                <article class="c-card c-card--banner collection-banner" data-collection="01" data-swap="video">
+                    <div class="c-card-media-wrap">
+                        <img class="c-card-img" src="/assets/collection-01.jpg" alt="Collection 01" />
+
+                        <div class="c-card-media-wrap-hover" aria-hidden="true">
+                            <video class="c-card-video" muted loop playsinline preload="metadata">
+                                <source src="/assets/collection-01-hover.mp4" type="video/mp4" />
+                            </video>
+                        </div>
+                    </div>
+                    <div class="c-card-center">
+                        <div class="c-card-title">COLLECTION <span class="c-card-title-num">01</span></div>
+                    </div>
+                </article>
+
+                <div class="campaign-grid-2 collection-grid">
+                    <article class="c-card c-card--half collection-card" data-collection="02" data-swap="image">
+                        <div class="c-card-media-wrap">
+                            <img class="c-card-img" src="/assets/collection-02.jpg" alt="Collection 02" />
+
+                            <div class="c-card-media-wrap-hover" aria-hidden="true">
+                                <img class="c-card-img" src="/assets/collection-02-03-hover.jpg"
+                                    alt="Collection 02 hover" />
+                            </div>
+                        </div>
+                        <div class="c-card-center">
+                            <div class="c-card-title c-card-title--sm">COLLECTION <span
+                                    class="c-card-title-num">02</span></div>
+                        </div>
+                    </article>
+
+                    <article class="c-card c-card--half collection-card" data-collection="03" data-swap="image">
+                        <div class="c-card-media-wrap">
+                            <img class="c-card-img" src="/assets/collection-03.jpg" alt="Collection 03" />
+
+                            <div class="c-card-media-wrap-hover" aria-hidden="true">
+                                <img class="c-card-img" src="/assets/collection-02-03-hover.jpg"
+                                    alt="Collection 03 hover" />
+                            </div>
+                        </div>
+                        <div class="c-card-center">
+                            <div class="c-card-title c-card-title--sm">COLLECTION <span
+                                    class="c-card-title-num">03</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="ticker" aria-label="Auto scrolling text">
+            <div class="ticker-wrap">
+                <div class="ticker-track" id="tickerTrack">
+                    <div class="ticker-group">
+                        <span class="ticker-item">NEW ARRIVAL</span>
+                        <img class="ticker-arrow" src="/assets/left.png" alt="" aria-hidden="true" />
+                        <span class="ticker-item">BEST SELLING</span>
+                        <img class="ticker-arrow" src="/assets/right.png" alt="" aria-hidden="true" />
+                    </div>
+
+                    <div class="ticker-group" aria-hidden="true">
+                        <span class="ticker-item">NEW ARRIVAL</span>
+                        <img class="ticker-arrow" src="/assets/left.png" alt="" aria-hidden="true" />
+                        <span class="ticker-item">BEST SELLING</span>
+                        <img class="ticker-arrow" src="/assets/right.png" alt="" aria-hidden="true" />
+                    </div>
+
+                    <div class="ticker-group" aria-hidden="true">
+                        <span class="ticker-item">NEW ARRIVAL</span>
+                        <img class="ticker-arrow" src="/assets/left.png" alt="" aria-hidden="true" />
+                        <span class="ticker-item">BEST SELLING</span>
+                        <img class="ticker-arrow" src="/assets/right.png" alt="" aria-hidden="true" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" aria-label="Service highlights">
+            <div class="container features-inner">
+                <article class="feature">
+                    <h3 class="feature-title">WORLDWIDE SHIPPING</h3>
+                    <p class="feature-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </p>
+                </article>
+
+                <article class="feature">
+                    <h3 class="feature-title">CUSTOMER SERVICE</h3>
+                    <p class="feature-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </p>
+                </article>
+
+                <article class="feature">
+                    <h3 class="feature-title">SECURE PAYMENT</h3>
+                    <p class="feature-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="faq" aria-label="Frequently asked questions">
+            <div class="container faq-container">
+                <h2 class="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+                <p class="faq-subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non
+                    rhoncus commodo.</p>
+
+                <div class="faq-tabs" role="tablist" aria-label="FAQ categories">
+                    <button class="faq-tab is-active" type="button" role="tab" aria-selected="true"
+                        data-tab="orders">ORDERS</button>
+                    <button class="faq-tab" type="button" role="tab" aria-selected="false"
+                        data-tab="shipping">SHIPPING</button>
+                    <button class="faq-tab" type="button" role="tab" aria-selected="false" data-tab="returns">RETURNS
+                        &amp; EXCHANGES</button>
+                    <button class="faq-tab" type="button" role="tab" aria-selected="false" data-tab="sizing">SIZING
+                        &amp; PRODUCTS</button>
+                </div>
+
+                <div class="faq-list" id="faqList">
+                    <div class="faq-item" data-tab="orders">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>HOW DO I PLACE AN ORDER?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-tab="orders">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>CAN I CHANGE OR CANCEL MY ORDER?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-tab="shipping">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>DO YOU OFFER INTERNATIONAL SHIPPING?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-tab="shipping">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>HOW LONG DOES DELIVERY TAKE?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-tab="returns">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>WHAT IS YOUR RETURN POLICY?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-tab="sizing">
+                        <button class="faq-item-btn" type="button" aria-expanded="false">
+                            <span>HOW DO I FIND MY SIZE?</span>
+                            <span class="faq-item-icon" aria-hidden="true">⌄</span>
+                        </button>
+                        <div class="faq-item-panel">
+                            <p>Placeholder answer.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="inquiry" aria-label="Make an inquiry">
+            <div class="container inquiry-inner">
+                <div class="inquiry-copy">
+                    <h2 class="inquiry-title">MAKE AN<br />INQUIRY</h2>
+                    <p class="inquiry-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo.
+                    </p>
+                </div>
+
+                <form class="inquiry-form" action="#" method="post">
+                    <div class="inquiry-form-row inquiry-form-row--radio">
+                        <label class="radio">
+                            <input class="radio-input" type="radio" name="workmode" checked />
+                            <span class="radio-dot" aria-hidden="true"></span>
+                            <span class="radio-label">Onsite</span>
+                        </label>
+                        <label class="radio">
+                            <input class="radio-input" type="radio" name="workmode" />
+                            <span class="radio-dot" aria-hidden="true"></span>
+                            <span class="radio-label">Hybrid</span>
+                        </label>
+                    </div>
+
+                    <div class="inquiry-form-grid">
+                        <label class="field">
+                            <span class="field-label">Full name*</span>
+                            <input class="field-input" type="text" placeholder="" />
+                        </label>
+
+                        <label class="field field--email">
+                            <span class="field-label">Email*</span>
+                            <input class="field-input" type="email" value="Plaimanas@gmail.com" />
+                        </label>
+
+                        <label class="field">
+                            <span class="field-label">Phone Number*</span>
+                            <input class="field-input" type="tel" placeholder="" />
+                        </label>
+
+                        <label class="field">
+                            <span class="field-label">Select Subject*</span>
+                            <select class="field-select">
+                                <option value="" selected disabled>Select</option>
+                                <option>Orders</option>
+                                <option>Shipping</option>
+                                <option>Returns</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <label class="check">
+                        <input class="check-input" type="checkbox" />
+                        <span class="check-box" aria-hidden="true"></span>
+                        <span class="check-label">I agree to all terms &amp; conditions</span>
+                    </label>
+
+                    <button class="btn btn--send" type="submit">SEND</button>
+                </form>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="back-homepage"><a href="#">HOMEPAGE</a></div>
+        </div>
+        <footer class="footer" aria-label="Footer">
+            <div class="container">
+                <div class="footer-inner">
+                    <div class="footer-group">
+                        <div class="footer-title">ABOUT</div>
+                        <a class="footer-link" href="#">Women</a>
+                        <a class="footer-link" href="#">Collections</a>
+                        <a class="footer-link" href="#">Editorial</a>
+                        <a class="footer-link" href="#">Stories</a>
+                    </div>
+
+                    <div class="footer-group">
+                        <div class="footer-title">HELP</div>
+                        <a class="footer-link" href="#">Payment Notification</a>
+                        <a class="footer-link" href="#">Customer Service</a>
+                        <a class="footer-link" href="#">FAQ</a>
+                    </div>
+
+                    <div class="footer-group">
+                        <div class="footer-title">SOCIAL</div>
+                        <a class="footer-link" href="#">Instagram</a>
+                        <a class="footer-link" href="#">Facebook</a>
+                    </div>
+
+                    <div class="footer-group">
+                        <div class="footer-title">LEGAL</div>
+                        <a class="footer-link" href="#">Terms &amp; Conditions</a>
+                        <a class="footer-link" href="#">Privacy Policy</a>
+                        <a class="footer-link" href="#">Cookies Policy</a>
+                    </div>
+
+                    <div class="footer-group footer-group--newsletter">
+                        <div class="footer-title">NEWSLETTER</div>
+                        <label class="newsletter">
+                            <input class="newsletter-input" type="email" placeholder="Email" />
+                        </label>
+                        <button class="newsletter-btn" type="button">SUBSCRIBE</button>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-brand">©PLAIMANAS</div>
+                    <div class="footer-credit">Web by ::*</div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
